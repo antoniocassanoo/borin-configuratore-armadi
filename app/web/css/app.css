@@ -1,0 +1,20 @@
+/* BORIN Configuratore armadi · app: quello che cambia rispetto al pannello (finestra larga, niente Photoshop). */
+
+/* La finestra dell'app è larga: la scheda d'ordine resta leggibile e centrata. */
+#contenuto { max-width: 1400px; margin: 0 auto; width: 100%; }
+@media (min-width: 1100px) {
+  .banco { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 16px; }
+  .opz .dett { height: 110px; }
+}
+/* I pezzi sono ritagliati al loro riquadro: posizione e misura le dà app.js. */
+.pila img { width: auto; height: auto; }
+
+/* pareti colorate: il colore con la forma del pezzo (maschera alfa), in multiply come nel PSD */
+.pila .tinta { position: absolute; background: var(--tinta, #fff); -webkit-mask-size: 100% 100%; mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; }
+
+/* avviso di aggiornamento, sotto la testata */
+.barra-agg { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 9px 16px;
+  background: color-mix(in srgb, var(--accento) 16%, transparent); border-bottom: 1px solid var(--accento); font-size: 12.5px; }
+.barra-agg[hidden] { display: none; }
+.barra-agg .tenue { color: var(--tenue); margin-left: 6px; }

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BORIN Configuratore armadi</title>
+<link rel="icon" href="img/icona@2x.png">
+<link rel="stylesheet" href="css/borin.css">
+<link rel="stylesheet" href="css/armadi.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="intro" role="presentation">
+<!--INTRO-->
+  <div class="intro-sotto">Configuratore armadi</div>
+  <div class="intro-salta">clic per entrare</div>
+</div>
+<header class="testa">
+  <div class="marchio">
+<!--MARCHIO-->
+  </div>
+  <div class="titolo"><b>Configuratore armadi</b><span>app, versione <span id="versione">—</span></span></div>
+  <div class="statoPs" id="statoServer" title="Collegamento con il motore dell'app"><i></i><span>Motore…</span></div>
+</header>
+<div class="barra-agg" id="barraAgg" role="status" hidden>
+  <span><b>È uscita la versione <span id="aggVer"></span></b> <span id="aggNovita" class="tenue"></span></span>
+  <button class="pulsante primario" id="bAggiorna">Aggiorna adesso</button>
+</div>
+<nav class="schede" role="tablist">
+  <button role="tab" data-scheda="armadio" aria-selected="true">Armadio</button>
+  <button role="tab" data-scheda="info" aria-selected="false">Info</button>
+</nav>
+<main id="contenuto">
+<!-- ================================================================ ARMADIO -->
+<section id="s-armadio" class="scheda attiva" role="tabpanel">
+  <article class="blocco riga-tipi">
+    <h2><span class="passo">1</span>Tipo</h2>
+    <div class="tipi" id="tipi" role="radiogroup" aria-label="Tipo di armadio"></div>
+  </article>
+  <div class="banco">
+    <div class="colonna-vista">
+      <figure class="piatto" id="piatto" title="Clic per ingrandire">
+        <div class="pila" id="pila"></div>
+      </figure>
+    </div>
+    <div class="colonna-scelte">
+      <article class="blocco" id="bloccoScelte">
+        <h2><span class="passo">2</span>Scelte <span class="dx" id="contaCombinazioni"></span></h2>
+        <div id="gruppi"><p class="nota" style="margin:0">Carico gli armadi…</p></div>
+      </article>
+      <article class="blocco" id="bloccoUscita">
+        <h2><span class="passo">3</span>Nome e cartella</h2>
+        <div class="targhetta">
+          <div class="campo-nome">
+            <input type="text" id="nomeFile" spellcheck="false" autocomplete="off" aria-label="Nome del file">
+            <button class="pulsante leggero" id="bNomeAuto" title="Torna al nome automatico" hidden>Automatico</button>
+          </div>
+          <p class="nota piccola">Il nome si scrive da solo con le scelte; puoi cambiarlo.</p>
+        </div>
+        <span class="etichetta">Dove salvare</span>
+        <div class="percorso"><span class="via vuota" id="viaUscita">Nessuna cartella scelta</span><button class="pulsante leggero" id="bApriUscita" title="Apri la cartella">Apri</button><button class="pulsante" id="bUscita">Cambia…</button></div>
+        <span class="etichetta">Formati</span>
+        <div class="chip-formati" id="chipFormati">
+          <label class="chip"><input type="checkbox" data-k="jpg"><span><b>JPG</b><small>su bianco</small></span></label>
+          <label class="chip"><input type="checkbox" data-k="png"><span><b>PNG</b><small>trasparente</small></span></label>
+          <label class="chip"><input type="checkbox" data-k="webp"><span><b>WebP</b><small>trasparente</small></span></label>
+        </div>
+        <details class="avanzate">
+          <summary>Cartelle <span class="riassunto" id="rUscite"></span></summary>
+          <span class="etichetta">Come ordinarli</span>
+          <div class="seg" id="sceltaStruttura">
+            <button data-v="FORMATO">Per formato</button>
+            <button data-v="PER_PRODOTTO">Per armadio</button>
+            <button data-v="UNICA">Tutti insieme</button>
+          </div>
+          <p class="nota piccola" id="esempioUscita"></p>
+        </details>
+      </article>
+      <article class="blocco" id="bloccoEsito" hidden>
+        <h2><span id="esitoTitolo">Fatto</span> <span class="dx num" id="esitoDurata"></span></h2>
+        <div class="esito">
+          <div class="esito-img" id="esitoImg"></div>
+          <div class="esito-testo" id="esitoTesto"></div>
+        </div>
+        <div class="riga" style="margin-top:10px">
+          <button class="pulsante" id="bEsitoCartella">Apri la cartella</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<!-- ================================================================ INFO -->
+<section id="s-info" class="scheda" role="tabpanel">
+  <article class="blocco">
+    <h2>Come si usa</h2>
+    <ol class="nota" style="padding-left:18px;margin:0">
+      <li>Scegli il tipo: singolo, doppio o triplo.</li>
+      <li>Scegli il colore delle pareti (tabella MTS HPL; gli interni restano bianchi), poi base, scomparti e serratura: l'anteprima cambia subito e il nome del file si scrive da solo.</li>
+      <li>Premi <b>Crea l'immagine</b>: l'app prepara l'immagine e-commerce come BORIN Batch (tela 5120 × 5120, armadio al 60 %, ombra, colore BORIN) nei formati scelti. Non serve Photoshop.</li>
+      <li><b>Tutte le combinazioni</b> crea in fila tutte le varianti del tipo e del colore scelti. Si può fermare: finisce quella in corso.</li>
+    </ol>
+  </article>
+  <article class="blocco">
+    <h2>Aggiornamenti</h2>
+    <p class="nota" id="aggInfo" style="margin-top:0">—</p>
+    <div class="riga" style="margin-top:10px"><button class="pulsante" id="bCercaAgg">Cerca aggiornamenti</button></div>
+    <p class="nota">L'app controlla da sola a ogni apertura. Con «Aggiorna adesso» scarica la versione nuova da GitHub, controlla che sia integra, la mette al posto di questa e si riapre.</p>
+  </article>
+  <article class="blocco">
+    <h2>Aspetto</h2>
+    <div class="seg" id="sceltaTema">
+      <button data-v="scuro">Scuro Ossidiana</button>
+      <button data-v="chiaro">Chiaro Inox</button>
+    </div>
+  </article>
+  <article class="blocco">
+    <h2>Diagnostica</h2>
+    <table class="tabella" id="diagnostica"></table>
+    <div class="riga" style="margin-top:10px">
+      <button class="pulsante" id="bCartellaDati">Cartella dei dati</button>
+    </div>
+  </article>
+</section>
+</main>
+
+<footer class="azioni">
+  <div class="avanzamento" id="avanzamento" hidden>
+    <div class="testo"><span id="avTesto">—</span><span id="avTempo" class="num"></span></div>
+    <div class="barra"><i id="avBarra"></i></div>
+    <div class="fase" id="avFase"></div>
+  </div>
+  <div class="pulsanti" id="pulsanti">
+    <button class="pulsante grande" id="bTutte" disabled>Tutte le combinazioni</button>
+    <button class="pulsante grande primario" id="bCrea" disabled>Crea l'immagine</button>
+  </div>
+  <div class="pulsanti" id="pulsantiCorsa" hidden>
+    <button class="pulsante grande" id="bFerma">Ferma dopo questa</button>
+  </div>
+</footer>
+
+<div id="lente" hidden><div class="pila" id="pilaLente"></div></div>
+<div id="erroreJS" hidden><button title="Chiudi">×</button><span></span></div>
+<script src="app.js"></script>
+</body>
+</html>

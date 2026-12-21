@@ -1,0 +1,552 @@
+{
+ "larghezza": 1570,
+ "altezza": 2510,
+ "gruppi": [
+  {
+   "tipo": "extra",
+   "n": 2,
+   "nome": "Base",
+   "nomePSD": "EXTRA 2 · Base",
+   "visibile": true,
+   "opzioni": [
+    {
+     "nome": "Piedi tondi",
+     "file": "extra-2-base-piedi-tondi.png",
+     "x": 260,
+     "y": 2082,
+     "w": 1139,
+     "h": 327,
+     "metodo": "normal",
+     "opacita": 1,
+     "opacitaPSD": 1.0,
+     "visibile": false
+    },
+    {
+     "nome": "Base perimetrale",
+     "file": "extra-2-base-base-perimetrale.png",
+     "x": 222,
+     "y": 2073,
+     "w": 1212,
+     "h": 343,
+     "metodo": "normal",
+     "opacita": 1,
+     "opacitaPSD": 1.0,
+     "visibile": false
+    },
+    {
+     "nome": "Piedini avvitati",
+     "file": "extra-2-base-piedini-avvitati.png",
+     "x": 279,
+     "y": 2085,
+     "w": 1102,
+     "h": 306,
+     "metodo": "normal",
+     "opacita": 1,
+     "opacitaPSD": 1.0,
+     "visibile": true
+    }
+   ],
+   "proposta": "Piedini avvitati"
+  },
+  {
+   "tipo": "standard",
+   "nome": "Standard",
+   "nomePSD": "STANDARD",
+   "visibile": true,
+   "figli": [
+    {
+     "nome": "Corpo · tetto inclinato, scomparto superiore, divisorio sporco/pulito, asta appendiabiti",
+     "file": "standard-corpo-tetto-inclinato-scomparto-superiore-divisorio.png",
+     "x": 99,
+     "y": 117,
+     "w": 1348,
+     "h": 2095,
+     "metodo": "normal",
+     "opacita": 1,
+     "opacitaPSD": 1.0,
+     "visibile": true
+    },
+    {
+     "nome": "Ritocco · serratura della foto tolta (anta 3)",
+     "file": "standard-ritocco-serratura-della-foto-tolta-anta-3.png",
+     "x": 1147,
+     "y": 1198,
+     "w": 67,
+     "h": 136,
+     "metodo": "normal",
+     "opacita": 1,
+     "opacitaPSD": 1.0,
+     "visibile": true
+    },
+    {
+     "nome": "Ritocco · serratura della foto tolta (anta 2)",
+     "file": "standard-ritocco-serratura-della-foto-tolta-anta-2.png",
+     "x": 790,
+     "y": 1191,
+     "w": 62,
+     "h": 131,
+     "metodo": "normal",
+     "opacita": 1,
+     "opacitaPSD": 1.0,
+     "visibile": true
+    },
+    {
+     "nome": "Ritocco · cerniera alta anta 2",
+     "file": "standard-ritocco-cerniera-alta-anta-2.png",
+     "x": 514,
+     "y": 351,
+     "w": 34,
+     "h": 27,
+     "metodo": "normal",
+     "opacita": 1,
+     "opacitaPSD": 1.0,
+     "visibile": true
+    },
+    {
+     "nome": "Ritocco · cerniera alta anta 3",
+     "file": "standard-ritocco-cerniera-alta-anta-3.png",
+     "x": 844,
+     "y": 325,
+     "w": 40,
+     "h": 28,
+     "metodo": "normal",
+     "opacita": 1,
+     "opacitaPSD": 1.0,
+     "visibile": true
+    }
+   ]
+  },
+  {
+   "tipo": "extra",
+   "n": 1,
+   "nome": "Scomparti inferiori",
+   "nomePSD": "EXTRA 1 · Scomparti inferiori",
+   "visibile": true,
+   "opzioni": [
+    {
+     "nome": "Scarpe 1 paio",
+     "gruppo": true,
+     "visibile": true,
+     "metodo": "pass",
+     "opacita": 1.0,
+     "figli": [
+      {
+       "nome": "Scomparto",
+       "file": "extra-1-scomparti-inferiori-scarpe-1-paio-scomparto.png",
+       "x": 232,
+       "y": 625,
+       "w": 304,
+       "h": 1495,
+       "metodo": "normal",
+       "opacita": 1,
+       "opacitaPSD": 1.0,
+       "visibile": true
+      },
+      {
+       "nome": "Contenuto · ombra scarpe scure",
+       "file": "extra-1-scomparti-inferiori-scarpe-1-paio-contenuto-ombra-sc.png",
+       "x": 248,
+       "y": 1910,
+       "w": 281,
+       "h": 175,
+       "metodo": "multiply",
+       "opacita": 1,
+       "opacitaPSD": 1.0,
+       "visibile": true
+      },
+      {
+       "nome": "Contenuto · scarpe scure",
+       "file": "extra-1-scomparti-inferiori-scarpe-1-paio-contenuto-scarpe-s.png",
+       "x": 275,
+       "y": 1912,
+       "w": 254,
+       "h": 170,
+       "metodo": "normal",
+       "opacita": 1,
+       "opacitaPSD": 1.0,
+       "visibile": true
+      }
+     ]
+    },
+    {
+     "nome": "Scarpe 2 paia",
+     "gruppo": true,
+     "visibile": true,
+     "metodo": "pass",
+     "opacita": 1.0,
+     "figli": [
+      {
+       "nome": "Scomparto",
+       "file": "extra-1-scomparti-inferiori-scarpe-2-paia-scomparto.png",
+       "x": 232,
+       "y": 625,
+       "w": 304,
+       "h": 1495,
+       "metodo": "normal",
+       "opacita": 1,
+       "opacitaPSD": 1.0,
+       "visibile": true
+      },
+      {
+       "nome": "Contenuto · ombra scarpe bianche",
+       "file": "extra-1-scomparti-inferiori-scarpe-2-paia-contenuto-ombra-sc.png",
+       "x": 303,
+       "y": 1725,
+       "w": 226,
+       "h": 178,
+       "metodo": "multiply",
+       "opacita": 1,
+       "opacitaPSD": 1.0,
+       "visibile": true
+      },
+      {
+       "nome": "Contenuto · scarpe bianche",
+       "file": "extra-1-scomparti-inferiori-scarpe-2-paia-contenuto-scarpe-b.png",
+       "x": 331,
+       "y": 1728,
+       "w": 198,
+       "h": 165,
+       "metodo": "normal",
+       "opacita": 1,
+       "opacitaPSD": 1.0,
+       "visibile": true
+      },
+      {
+       "nome": "Contenuto · ombra scarpe scure",
+       "file": "extra-1-scomparti-inferiori-scarpe-2-paia-contenuto-ombra-sc-2.png",
+       "x": 248,
+       "y": 1910,
+       "w": 281,
+       "h": 175,
+       "metodo": "multiply",
+       "opacita": 1,
+       "opacitaPSD": 1.0,
+       "visibile": true
+      },
+      {
+       "nome": "Contenuto · scarpe scure",
+       "file": "extra-1-scomparti-inferiori-scarpe-2-paia-contenuto-scarpe-s.png",
+       "x": 275,
+       "y": 1912,
+       "w": 254,
+       "h": 170,
+       "metodo": "normal",
+       "opacita": 1,
+       "opacitaPSD": 1.0,
+       "visibile": true
+      }
+     ]
+    },
+    {
+     "nome": "Stivali",
+     "gruppo": true,
+     "visibile": true,
+     "metodo": "pass",
+     "opacita": 1.0,
+     "figli": [
+      {
+       "nome": "Scomparto",
+       "file": "extra-1-scomparti-inferiori-stivali-scomparto.png",
+       "x": 223,
+       "y": 619,
+       "w": 328,
+       "h": 1504,
+       "metodo": "normal",
+       "opacita": 1,
+       "opacitaPSD": 1.0,
+       "visibile": true
+      },
+      {
+       "nome": "Contenuto · ombra stivali",
+       "file": "extra-1-scomparti-inferiori-stivali-contenuto-ombra-stivali.png",
+       "x": 230,
+       "y": 1693,
+       "w": 299,
+       "h": 386,
+       "metodo": "multiply",
+       "opacita": 1,
+       "opacitaPSD": 1.0,
+       "visibile": true
+      },
+      {
+       "nome": "Contenuto · stivali",
+       "file": "extra-1-scomparti-inferiori-stivali-contenuto-stivali.png",
+       "x": 242,
+       "y": 1710,
+       "w": 287,
+       "h": 362,
+       "metodo": "normal",
+       "opacita": 1,
+       "opacitaPSD": 1.0,
+       "visibile": true
+      }
+     ]
+    }
+   ],
+   "proposta": "Scarpe 1 paio"
+  },
+  {
+   "tipo": "colore",
+   "nome": "Pareti",
+   "nomePSD": "COLORE · Pareti",
+   "visibile": true,
+   "figli": [
+    {
+     "nome": "Anta 3",
+     "file": "colore-pareti-anta-3.png",
+     "x": 858,
+     "y": 316,
+     "w": 369,
+     "h": 1884,
+     "metodo": "normal",
+     "opacita": 1,
+     "opacitaPSD": 1.0,
+     "visibile": true
+    },
+    {
+     "nome": "Tetto e fianco",
+     "file": "colore-pareti-tetto-e-fianco.png",
+     "x": 216,
+     "y": 118,
+     "w": 1229,
+     "h": 2093,
+     "metodo": "multiply",
+     "opacita": 1,
+     "opacitaPSD": 1.0,
+     "visibile": true
+    },
+    {
+     "nome": "Anta 2",
+     "file": "colore-pareti-anta-2.png",
+     "x": 533,
+     "y": 342,
+     "w": 329,
+     "h": 1811,
+     "metodo": "normal",
+     "opacita": 1,
+     "opacitaPSD": 1.0,
+     "visibile": true
+    },
+    {
+     "nome": "Anta aperta",
+     "file": "colore-pareti-anta-aperta.png",
+     "x": 108,
+     "y": 347,
+     "w": 121,
+     "h": 1801,
+     "metodo": "multiply",
+     "opacita": 1,
+     "opacitaPSD": 1.0,
+     "visibile": true
+    }
+   ]
+  },
+  {
+   "tipo": "extra",
+   "n": 3,
+   "nome": "Serratura",
+   "nomePSD": "EXTRA 3 · Serratura",
+   "visibile": true,
+   "opzioni": [
+    {
+     "nome": "Pomolo",
+     "gruppo": true,
+     "visibile": false,
+     "metodo": "pass",
+     "opacita": 1.0,
+     "figli": [
+      {
+       "nome": "Ombra pomolo 2 · anta 2",
+       "file": "extra-3-serratura-pomolo-ombra-pomolo-2-anta-2.png",
+       "x": 796,
+       "y": 1261,
+       "w": 44,
+       "h": 44,
+       "metodo": "normal",
+       "opacita": 1,
+       "opacitaPSD": 0.451,
+       "visibile": true
+      },
+      {
+       "nome": "Pomolo 2 · anta 2",
+       "file": "extra-3-serratura-pomolo-pomolo-2-anta-2.png",
+       "x": 804,
+       "y": 1268,
+       "w": 21,
+       "h": 23,
+       "metodo": "normal",
+       "opacita": 1,
+       "opacitaPSD": 1.0,
+       "visibile": true
+      },
+      {
+       "nome": "Ombra pomolo 1 · anta 2",
+       "file": "extra-3-serratura-pomolo-ombra-pomolo-1-anta-2.png",
+       "x": 737,
+       "y": 1258,
+       "w": 48,
+       "h": 50,
+       "metodo": "normal",
+       "opacita": 1,
+       "opacitaPSD": 0.451,
+       "visibile": true
+      },
+      {
+       "nome": "Pomolo 1 · anta 2",
+       "file": "extra-3-serratura-pomolo-pomolo-1-anta-2.png",
+       "x": 744,
+       "y": 1267,
+       "w": 26,
+       "h": 21,
+       "metodo": "normal",
+       "opacita": 1,
+       "opacitaPSD": 1.0,
+       "visibile": true
+      },
+      {
+       "nome": "Ombra pomolo 2 · anta 3",
+       "file": "extra-3-serratura-pomolo-ombra-pomolo-2-anta-3.png",
+       "x": 1156,
+       "y": 1270,
+       "w": 44,
+       "h": 44,
+       "metodo": "normal",
+       "opacita": 1,
+       "opacitaPSD": 0.451,
+       "visibile": true
+      },
+      {
+       "nome": "Pomolo 2 · anta 3",
+       "file": "extra-3-serratura-pomolo-pomolo-2-anta-3.png",
+       "x": 1164,
+       "y": 1277,
+       "w": 21,
+       "h": 23,
+       "metodo": "normal",
+       "opacita": 1,
+       "opacitaPSD": 1.0,
+       "visibile": true
+      },
+      {
+       "nome": "Ombra pomolo 1 · anta 3",
+       "file": "extra-3-serratura-pomolo-ombra-pomolo-1-anta-3.png",
+       "x": 1097,
+       "y": 1267,
+       "w": 48,
+       "h": 50,
+       "metodo": "normal",
+       "opacita": 1,
+       "opacitaPSD": 0.451,
+       "visibile": true
+      },
+      {
+       "nome": "Pomolo 1 · anta 3",
+       "file": "extra-3-serratura-pomolo-pomolo-1-anta-3.png",
+       "x": 1104,
+       "y": 1276,
+       "w": 26,
+       "h": 21,
+       "metodo": "normal",
+       "opacita": 1,
+       "opacitaPSD": 1.0,
+       "visibile": true
+      }
+     ]
+    },
+    {
+     "nome": "Farfalla",
+     "gruppo": true,
+     "visibile": false,
+     "metodo": "pass",
+     "opacita": 1.0,
+     "figli": [
+      {
+       "nome": "Farfalla · anta 2",
+       "file": "extra-3-serratura-farfalla-farfalla-anta-2.png",
+       "x": 783,
+       "y": 1206,
+       "w": 48,
+       "h": 117,
+       "metodo": "normal",
+       "opacita": 1,
+       "opacitaPSD": 1.0,
+       "visibile": true
+      },
+      {
+       "nome": "Farfalla · anta 3",
+       "file": "extra-3-serratura-farfalla-farfalla-anta-3.png",
+       "x": 1143,
+       "y": 1215,
+       "w": 48,
+       "h": 117,
+       "metodo": "normal",
+       "opacita": 1,
+       "opacitaPSD": 1.0,
+       "visibile": true
+      }
+     ]
+    },
+    {
+     "nome": "Antiscasso",
+     "gruppo": true,
+     "visibile": true,
+     "metodo": "pass",
+     "opacita": 1.0,
+     "figli": [
+      {
+       "nome": "Ombra pezzettino inferiore · anta 2",
+       "file": "extra-3-serratura-antiscasso-ombra-pezzettino-inferiore-anta.png",
+       "x": 781,
+       "y": 1344,
+       "w": 51,
+       "h": 27,
+       "metodo": "normal",
+       "opacita": 1,
+       "opacitaPSD": 0.5098,
+       "visibile": true
+      },
+      {
+       "nome": "Antiscasso · anta 2",
+       "file": "extra-3-serratura-antiscasso-antiscasso-anta-2.png",
+       "x": 786,
+       "y": 1208,
+       "w": 46,
+       "h": 150,
+       "metodo": "normal",
+       "opacita": 1,
+       "opacitaPSD": 1.0,
+       "visibile": true
+      },
+      {
+       "nome": "Ombra pezzettino inferiore · anta 3",
+       "file": "extra-3-serratura-antiscasso-ombra-pezzettino-inferiore-anta-2.png",
+       "x": 1141,
+       "y": 1353,
+       "w": 51,
+       "h": 27,
+       "metodo": "normal",
+       "opacita": 1,
+       "opacitaPSD": 0.5098,
+       "visibile": true
+      },
+      {
+       "nome": "Antiscasso · anta 3",
+       "file": "extra-3-serratura-antiscasso-antiscasso-anta-3.png",
+       "x": 1146,
+       "y": 1217,
+       "w": 46,
+       "h": 150,
+       "metodo": "normal",
+       "opacita": 1,
+       "opacitaPSD": 1.0,
+       "visibile": true
+      }
+     ]
+    }
+   ],
+   "proposta": "Antiscasso"
+  }
+ ],
+ "avvisi": [],
+ "psd": "Armadio Triplo.psd"
+}

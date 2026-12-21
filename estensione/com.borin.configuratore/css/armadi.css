@@ -128,6 +128,9 @@ details.avanzate > summary .riassunto { font-weight: 400; color: var(--fioco); f
 
 /* ------------------------------------------------------------------ lente: la composizione ingrandita */
 #lente { position: fixed; inset: 0; background: #fff; z-index: 60; cursor: zoom-out; overflow: hidden; }
+/* borin.css dà il fondo bianco alle immagini della lente; qui sono i pezzi trasparenti della pila: senza questa riga
+   ogni pezzo diventa un rettangolo bianco (gambe e scarpe coperte, pareti colorate a riquadro). */
+#lente .pila img { max-width: none; max-height: none; background: transparent; }
 
 /* avanzamento sotto, fase in piccolo */
 .avanzamento .fase { font-size: 11px; color: var(--fioco); margin-top: 4px; min-height: 1.2em; }

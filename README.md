@@ -1,47 +1,78 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/immagini/banner-scuro.png">
+  <img alt="BORIN Configuratore armadi: componi l'armadio spogliatoio e scarica l'immagine e-commerce pronta, senza Photoshop" src="docs/immagini/banner-chiaro.png" width="100%">
+</picture>
+
 # BORIN Configuratore armadi
 
-Pannello di Photoshop per comporre gli armadi spogliatoio BORIN (singolo, doppio, triplo) e salvarne le immagini
-e-commerce. L'output è quello di BORIN Batch: tela 5120 × 5120 a 300 DPI, armadio al 60 %, ombra, colore BORIN,
-PSD, JPG, PNG e WebP.
+Componi l'armadio spogliatoio BORIN (singolo, doppio o triplo) e scarica l'immagine e-commerce pronta. **Senza Photoshop.**
 
-Photoshop 2022 (23.0) o successivo · Mac e Windows · si aggiorna da solo, PSD compresi.
+## Scarica l'app
 
-## Scaricare
+<a href="https://github.com/antoniocassanoo/borin-configuratore-armadi/releases/download/app-v0.1.0/BORIN-Configuratore-armadi-Windows.zip"><img alt="Scarica l'app per Windows" src="docs/immagini/scarica-windows.png" width="420"></a>
+
+**[BORIN-Configuratore-armadi-Windows.zip](https://github.com/antoniocassanoo/borin-configuratore-armadi/releases/download/app-v0.1.0/BORIN-Configuratore-armadi-Windows.zip)** · Windows 10 e 11 · nello zip ci sono l'app e il riepilogo
+[«Cosa fa il Configuratore armadi»](docs/riepilogo/Cosa%20fa%20il%20Configuratore%20armadi.pdf) (PDF, 4 pagine).
+
+1. Scarica lo zip con il pulsante qui sopra.
+2. Clic destro sullo zip › **Estrai tutto**. Metti «BORIN Configuratore armadi» sul Desktop o in una cartella tua.
+3. Doppio clic su **BORIN Configuratore armadi**. Non si installa niente: l'app si apre nella sua finestra.
+   La prima volta Windows può scrivere «Windows ha protetto il PC»: **Ulteriori informazioni › Esegui comunque**.
+
+**Si aggiorna da sola.** A ogni apertura controlla qui se è uscita una versione nuova. Se c'è, in alto compare
+**Aggiorna adesso**: l'app scarica la versione nuova, controlla che sia integra, la mette al posto di quella vecchia e
+si riapre. Si può controllare anche a mano: scheda Info › Aggiornamenti.
+
+Sul Mac l'app per ora non c'è: si usa il [pannello per Photoshop](#il-pannello-per-photoshop).
+
+## Come funziona
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/immagini/come-funziona-scuro.png">
+  <img alt="1 Scegli l'armadio, 2 scegli i dettagli, 3 crea l'immagine" src="docs/immagini/come-funziona-chiaro.png" width="100%">
+</picture>
+
+1. **Scegli l'armadio**: singolo, doppio o triplo, in uno degli 11 colori della tabella MTS HPL.
+2. **Scegli i dettagli**: scomparti inferiori, base e serratura. L'anteprima cambia subito.
+3. **Crea l'immagine**: pochi secondi, con il nome del file già scritto. «Tutte le combinazioni» le crea tutte in fila.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/immagini/app-scuro.png">
+  <img alt="La finestra dell'app: tipo, colore, scomparti, base e serratura con l'anteprima dell'armadio" src="docs/immagini/app-chiaro.png" width="100%">
+</picture>
+
+## Che cosa esce
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/immagini/colori-scuro.png">
+  <img alt="Lo stesso armadio doppio in sei colori: bianco, giallo, verde, azzurro, blu e rosso" src="docs/immagini/colori-chiaro.png" width="100%">
+</picture>
+
+- **Tela 5120 × 5120 pixel a 300 DPI**, armadio al 60 % e centrato, ombra morbida che segue la base, colore BORIN:
+  le stesse regole di BORIN Batch per le foto del sito.
+- **JPG** su fondo bianco, **PNG** e **WebP** trasparenti.
+- **Nome automatico**, per esempio «Armadio Doppia Anta - Rosso RAL 3001 - Serratura Pomolo - Base Perimetrale - Scarpe 2 Paia».
+- **27 combinazioni** per tipo e colore: 891 immagini diverse in tutto.
+
+## Il pannello per Photoshop
+
+La versione di prima, dentro Photoshop 2022 (23.0) o successivo, su Mac e Windows. Serve a chi vuole anche il PSD a
+livelli per ritoccare.
 
 - **Mac**: [BORIN-Configuratore-Mac.zip](https://github.com/antoniocassanoo/borin-configuratore-armadi/releases/latest/download/BORIN-Configuratore-Mac.zip)
 - **Windows**: [BORIN-Configuratore-Windows.zip](https://github.com/antoniocassanoo/borin-configuratore-armadi/releases/latest/download/BORIN-Configuratore-Windows.zip)
 
-I due link scaricano sempre l'ultima versione. Le versioni precedenti sono nelle [release](https://github.com/antoniocassanoo/borin-configuratore-armadi/releases).
+1. Estrai lo zip, chiudi Photoshop e fai doppio clic su **Installa BORIN Configuratore**. Quando la finestra scrive «Fatto», premi un tasto.
+2. In Photoshop: **Finestra › Estensioni (precedenti) › BORIN Configuratore**.
+3. Alla prima apertura il pannello scarica da solo i tre progetti PSD (circa 65 MB).
 
-## Installare
-
-1. Estrai lo zip: sul Mac doppio clic, su Windows clic destro › **Estrai tutto**.
-2. Chiudi Photoshop e fai doppio clic su **Installa BORIN Configuratore**. Quando la finestra scrive «Fatto», premi un tasto.
-3. Apri Photoshop: **Finestra › Estensioni (precedenti) › BORIN Configuratore**
-   (in inglese: Window › Extensions (Legacy) › BORIN Configuratore).
-4. Alla prima apertura il pannello scarica da solo i tre progetti PSD (circa 65 MB) e prepara le anteprime.
-
-Se il sistema blocca l'installatore:
-- **Mac**: clic destro sul file › Apri › Apri; su macOS 15 e successivi anche Impostazioni di Sistema › Privacy e
-  sicurezza › «Apri comunque».
-- **Windows**: «Windows ha protetto il PC» › Ulteriori informazioni › Esegui comunque.
-
-## Usare
-
-1. Scegli il tipo: singolo, doppio o triplo.
-2. Scegli il colore delle pareti (tabella MTS HPL: bianco e 10 colori; gli interni restano bianchi), poi base,
-   scomparti inferiori e serratura: l'anteprima cambia subito e il nome del file si scrive da solo
-   (per esempio «Armadio Doppia Anta - Rosso RAL 3001 - Serratura Antiscasso - Piedini Avvitati - Scarpe 2 Paia»).
-3. Premi **Crea l'immagine**. **Tutte le …** crea in fila tutte le combinazioni del tipo scelto e si può fermare.
-
-## Aggiornamenti
-
-A ogni apertura il pannello controlla l'ultima release di questo repository:
-- se c'è una versione nuova del pannello mostra **Aggiorna adesso**; poi basta chiudere e riaprire il pannello;
-- se i progetti PSD sono cambiati li scarica da solo, controlla che siano integri e rifà le anteprime.
-
-Chi modifica i PSD può usare una cartella sua: Info › Progetti PSD › «Una cartella mia».
+Se il sistema blocca l'installatore: sul Mac clic destro › Apri › Apri (su macOS 15 anche Impostazioni di Sistema ›
+Privacy e sicurezza › «Apri comunque»); su Windows «Ulteriori informazioni › Esegui comunque».
+Anche il pannello si aggiorna da solo, PSD compresi.
 
 ## Per chi lo sviluppa
 
-Note tecniche, struttura dei PSD, collaudi e pubblicazione: [LEGGIMI-SVILUPPO.md](LEGGIMI-SVILUPPO.md).
+- **App**: `app/` (motore `motore.py`, server `server.py`, pagina `web/`), piano e comandi in [app/PIANO.md](app/PIANO.md).
+  Collaudi in `app/test/`. Versione nuova: `python app/pubblica_app.py 0.1.1 "novità|altra"`.
+- **Pannello**: note tecniche, struttura dei PSD e pubblicazione in [LEGGIMI-SVILUPPO.md](LEGGIMI-SVILUPPO.md).
+- **Grafiche e riepilogo PDF**: `docs/grafiche/` (`campioni.py`, `schermate.py`, `crea_grafiche.py`).

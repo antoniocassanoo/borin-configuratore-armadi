@@ -7,3 +7,13 @@ estensione/com.borin.configuratore/fonts/gotham/
 # Porta di debug della copia di sviluppo
 estensione/com.borin.configuratore/.debug
 node_modules/
+# App senza Photoshop: copie fatte da app/monta.py (fonte: estensione/) e file di lavoro
+app/web/index.html
+app/web/css/borin.css
+app/web/css/armadi.css
+app/web/fonts/
+app/web/img/
+app/dati/armadi.json
+app/dati/colori.json
+app/controllo/
+__pycache__/
