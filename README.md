@@ -13,6 +13,7 @@ Componi l'armadio spogliatoio BORIN (singolo, doppio o triplo) e scarica l'immag
 
 **[BORIN-Configuratore-armadi-Windows.zip](https://github.com/antoniocassanoo/borin-configuratore-armadi/releases/download/app-v0.1.0/BORIN-Configuratore-armadi-Windows.zip)** · Windows 10 e 11 · nello zip ci sono l'app e il riepilogo
 [«Cosa fa il Configuratore armadi»](docs/riepilogo/Cosa%20fa%20il%20Configuratore%20armadi.pdf) (PDF, 4 pagine).
+Il recap in breve, da leggere qui su GitHub: [docs/recap.md](docs/recap.md).
 
 1. Scarica lo zip con il pulsante qui sopra.
 2. Clic destro sullo zip › **Estrai tutto**. Metti «BORIN Configuratore armadi» sul Desktop o in una cartella tua.
